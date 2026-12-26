@@ -10,10 +10,10 @@
 
 ## 安装
 macOS 14+，Xcode Command Line Tools（xcode-select --install）。
-\`\`\`bash
+```bash
 bash build.sh
 open "outputs/拾序.app"
-\`\`\`
+```
 当前已验证 Apple 芯片源码编译及回归；Intel 构建未实测。应用本地签名，未 Apple 公证。
 
 ## 日常使用
@@ -22,4 +22,4 @@ open "outputs/拾序.app"
 数据保存在 ~/Library/Application Support/Shixu/events.json，可能含个人内容，勿上传，建议备份。无云同步或后台提醒。读数据失败时停止写入保护原文件。
 
 ## 开发
-work/UI.swift 界面、Store.swift 存储、BatchEditor.swift 批量录入、Importer.swift 导入、Lines.swift 文本拆分去重、read.js JXA。test.swift 与 mock.js/result.json 为虚构测试数据。运行 \`bash test.sh\` 进行保存/更新/筛选/排序/重载/删除/重复导入测试，不读取真实备忘录。
+work/UI.swift 界面、Store.swift 存储、BatchEditor.swift 批量录入、Importer.swift 导入、Lines.swift 文本拆分去重、read.js JXA。test.swift 与 mock.js/result.json 为虚构测试数据。运行 `bash test.sh` 进行保存/更新/筛选/排序/重载/删除/重复导入测试，不读取真实备忘录。
