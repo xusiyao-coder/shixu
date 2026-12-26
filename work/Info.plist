@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>拾序</string>
+	<key>CFBundleExecutable</key>
+	<string>Shixu</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.xusiyao-coder.shixu</string>
+	<key>CFBundleName</key>
+	<string>拾序</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>拾序需要读取备忘录列表和你勾选的正文，逐行生成事件。不会修改或删除原文。</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
